@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="necromancystaff"
+version="1.0.0"
+displayName="Necromancy Staff"
+description="""Посох призыва нежити для Minecraft 1.20.1 (Forge). Правый клик — призывает отряд зомби, с шифтом — скелетов."""
+
+[[dependencies.necromancystaff]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.necromancystaff]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
