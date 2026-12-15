@@ -1,0 +1,26 @@
+name: Build Mod
+
+on: [push, workflow_dispatch]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Права на запуск gradlew
+        run: chmod +x gradlew
+
+      - name: Сборка
+        run: ./gradlew build --no-daemon
+
+      - name: Загрузка jar-файла
+        uses: actions/upload-artifact@v4
+        with:
+          name: necromancy-staff
+          path: build/libs/*.jar
