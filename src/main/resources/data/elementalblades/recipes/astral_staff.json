@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " N ",
+    "DCD",
+    " R "
+  ],
+  "key": {
+    "N": { "item": "minecraft:netherite_ingot" },
+    "D": { "item": "minecraft:diamond" },
+    "C": { "item": "elementalblades:astral_core" },
+    "R": { "item": "minecraft:end_rod" }
+  },
+  "result": {
+    "item": "elementalblades:astral_staff",
+    "count": 1
+  }
+}

@@ -1,43 +1,68 @@
 plugins {
     id 'eclipse'
+    id 'idea'
+    id 'maven-publish'
     id 'net.minecraftforge.gradle' version '[6.0,6.2)'
 }
 
-version = '1.0.0'
-group = 'com.alisa.necromancystaff'
+version = mod_version
+group = mod_group_id
 
 base {
-    archivesName = 'necromancy-staff'
+    archivesName = 'MagicWeapons'
 }
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
 
 minecraft {
-    mappings channel: 'official', version: '1.20.1'
+    mappings channel: mapping_channel, version: mapping_version
+
+    copyIdeResources = true
+
     runs {
-        client {
+        configureEach {
             workingDirectory project.file('run')
+            property 'forge.logging.markers', 'REGISTRIES'
             property 'forge.logging.console.level', 'debug'
-            mods { necromancystaff { source sourceSets.main } }
+
+            mods {
+                "${mod_id}" {
+                    source sourceSets.main
+                }
+            }
         }
+
+        client {
+        }
+
         server {
-            property 'forge.logging.console.level', 'debug'
-            mods { necromancystaff { source sourceSets.main } }
+            args '--nogui'
         }
     }
+}
+
+repositories {
 }
 
 dependencies {
-    minecraft 'net.minecraftforge:forge:1.20.1-47.2.0'
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
 }
 
-jar {
+tasks.named('jar', Jar).configure {
     manifest {
         attributes([
-            'Specification-Title': 'necromancystaff',
-            'Specification-Version': '1',
-            'Implementation-Title': 'Necromancy Staff',
-            'Implementation-Version': project.version
+                'Specification-Title'     : mod_id,
+                'Specification-Vendor'    : mod_authors,
+                'Specification-Version'   : '1',
+                'Implementation-Title'    : project.name,
+                'Implementation-Version'  : project.version,
+                'Implementation-Vendor'   : mod_authors
         ])
     }
+
+    finalizedBy 'reobfJar'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
 }

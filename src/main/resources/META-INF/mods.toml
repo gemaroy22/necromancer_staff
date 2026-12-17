@@ -3,19 +3,21 @@ loaderVersion="[47,)"
 license="MIT"
 
 [[mods]]
-modId="necromancystaff"
+modId="elementalblades"
 version="1.0.0"
-displayName="Necromancy Staff"
-description="""Посох призыва нежити для Minecraft 1.20.1 (Forge). Правый клик — призывает отряд зомби, с шифтом — скелетов."""
+displayName="MagicWeapons"
+description='''
+MagicWeapons: стихийные мечи, посохи, булава и боевой рог. У каждого оружия три скилла (Z / X / C), которые открываются за убийства мобов.
+'''
 
-[[dependencies.necromancystaff]]
+[[dependencies.elementalblades]]
     modId="forge"
     mandatory=true
     versionRange="[47,)"
     ordering="NONE"
     side="BOTH"
 
-[[dependencies.necromancystaff]]
+[[dependencies.elementalblades]]
     modId="minecraft"
     mandatory=true
     versionRange="[1.20.1,1.21)"

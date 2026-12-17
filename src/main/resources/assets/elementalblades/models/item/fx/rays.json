@@ -1,0 +1,79 @@
+{
+ "textures": {
+  "glow": "elementalblades:item/effect/rays_glow",
+  "line": "elementalblades:item/effect/rays_line",
+  "particle": "elementalblades:item/effect/rays_line"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    7.9
+   ],
+   "to": [
+    16,
+    16,
+    7.9
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#glow",
+     "shade": false,
+     "tintindex": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#glow",
+     "shade": false,
+     "tintindex": 0
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    0,
+    8.0
+   ],
+   "to": [
+    16,
+    16,
+    8.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#line",
+     "shade": false
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#line",
+     "shade": false
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "elementalblades:item/effect/orb_line"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "custom_model_data": 1
+   },
+   "model": "elementalblades:item/fx/seal"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 2
+   },
+   "model": "elementalblades:item/fx/star"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 3
+   },
+   "model": "elementalblades:item/fx/web"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 4
+   },
+   "model": "elementalblades:item/fx/ring"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 5
+   },
+   "model": "elementalblades:item/fx/streaks"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 6
+   },
+   "model": "elementalblades:item/fx/burst"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7
+   },
+   "model": "elementalblades:item/fx/pillar"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 8
+   },
+   "model": "elementalblades:item/fx/orb"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 9
+   },
+   "model": "elementalblades:item/fx/slash"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 10
+   },
+   "model": "elementalblades:item/fx/runes"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 11
+   },
+   "model": "elementalblades:item/fx/crystal"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 12
+   },
+   "model": "elementalblades:item/fx/rays"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 13
+   },
+   "model": "elementalblades:item/fx/flare"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 21
+   },
+   "model": "elementalblades:item/fx/glyph_fire"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 22
+   },
+   "model": "elementalblades:item/fx/glyph_water"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 23
+   },
+   "model": "elementalblades:item/fx/glyph_storm"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 24
+   },
+   "model": "elementalblades:item/fx/glyph_dark"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 25
+   },
+   "model": "elementalblades:item/fx/glyph_sand"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 26
+   },
+   "model": "elementalblades:item/fx/glyph_nature"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 27
+   },
+   "model": "elementalblades:item/fx/glyph_magma"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 28
+   },
+   "model": "elementalblades:item/fx/glyph_necro"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 29
+   },
+   "model": "elementalblades:item/fx/glyph_astral"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 30
+   },
+   "model": "elementalblades:item/fx/glyph_horn"
+  }
+ ]
+}

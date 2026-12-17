@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AEA",
+    "EDE",
+    "AEA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:flowering_azalea"
+    },
+    "E": {
+      "item": "minecraft:emerald"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "item": "elementalblades:nature_core",
+    "count": 1
+  }
+}

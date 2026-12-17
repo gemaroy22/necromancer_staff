@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["GNG", "DCD", " G "],
+  "key": {
+    "G": {"item": "minecraft:gold_ingot"},
+    "N": {"item": "minecraft:netherite_ingot"},
+    "D": {"item": "minecraft:diamond"},
+    "C": {"item": "elementalblades:war_core"}
+  },
+  "result": {"item": "elementalblades:war_horn", "count": 1}
+}

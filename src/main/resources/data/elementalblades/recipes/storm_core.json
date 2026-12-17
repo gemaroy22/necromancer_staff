@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LRL",
+    "RDR",
+    "LRL"
+  ],
+  "key": {
+    "L": { "item": "minecraft:lightning_rod" },
+    "R": { "item": "minecraft:redstone_block" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "result": { "item": "elementalblades:storm_core", "count": 1 }
+}

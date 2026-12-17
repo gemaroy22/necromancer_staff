@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AEA",
+    "ENE",
+    "AEA"
+  ],
+  "key": {
+    "A": { "item": "minecraft:amethyst_shard" },
+    "E": { "item": "minecraft:ender_eye" },
+    "N": { "item": "minecraft:netherite_scrap" }
+  },
+  "result": {
+    "item": "elementalblades:astral_core",
+    "count": 1
+  }
+}

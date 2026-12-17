@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " N ",
+    "DCD",
+    " S "
+  ],
+  "key": {
+    "N": { "item": "minecraft:netherite_ingot" },
+    "D": { "item": "minecraft:diamond" },
+    "C": { "item": "elementalblades:sand_core" },
+    "S": { "item": "minecraft:diamond_sword" }
+  },
+  "result": { "item": "elementalblades:sand_sword", "count": 1 }
+}
